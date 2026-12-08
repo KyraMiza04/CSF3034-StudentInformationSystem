@@ -1,7 +1,7 @@
 package studentinformationsystem;
 public class StudentInformationSystem {
     public static void main(String[] args) {
-        String studentName = "Nur Kyra Miza";
+        String studentName = "Nur Kyra Miza Binti Mohd Nahar";
         String studentID = "S85017";
 
         int mark1 = 85;
