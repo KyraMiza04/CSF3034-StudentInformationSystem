@@ -14,6 +14,17 @@ public class StudentInformationSystem {
 
         System.out.println("First Mark: " + mark1);
         System.out.println("Second Mark: " + mark2);
+        int totalMark = mark1 + mark2;
+
+System.out.println("Total Mark: " + totalMark);
+
+if (totalMark >= 160) {
+    System.out.println("Result: Excellent");
+} else if (totalMark >= 120) {
+    System.out.println("Result: Good");
+} else {
+    System.out.println("Result: Needs Improvement");
+}
     }
     
 }
